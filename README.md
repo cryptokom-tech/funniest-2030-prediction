@@ -1,8 +1,10 @@
 # The Funniest 2030 Prediction in One Line
 
-[![make.fun](https://make.fun/badge/competition/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
+[![make.fun · u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
+[![rank](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/cryptokom-tech/funniest-2030-prediction/rank.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
+[![reward](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/cryptokom-tech/funniest-2030-prediction/reward.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
 
-Entry for the [make.fun bounty "The Funniest 2030 Prediction in One Line"](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1) — a program that writes one funny, realistic one-line prediction about the world in 2030 (at most 160 characters, wholesome humour fit for all ages).
+Entry for the [make.fun bounty "The Funniest 2030 Prediction in One Line"](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1) — a program that writes one funny, realistic one-line prediction about the world in 2030 (at most 160 characters, wholesome humour fit for all ages). Referral: https://make.fun/r/08bvq6fy
 
 ## The prediction
 
